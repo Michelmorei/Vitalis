@@ -1,0 +1,5 @@
+{
+  "name": "Agendador Google Calendar",
+  "description": "Sistema de agendamento integrado com Google Calendar para gerenciar horários e eventos.",
+  "requestFramePermissions": []
+}
